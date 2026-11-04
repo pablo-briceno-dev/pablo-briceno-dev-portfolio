@@ -197,7 +197,7 @@ const es: Block[] = [
   },
 ];
 
-const en: Block[] = [
+/* const en: Block[] = [
   {
     title: "1. Acceptance of the terms",
     paragraphs: [
@@ -360,7 +360,7 @@ const en: Block[] = [
       </>,
     ],
   },
-];
+]; */
 
 const renderBlocks = (blocks: Block[]) =>
   blocks.map((block) => (

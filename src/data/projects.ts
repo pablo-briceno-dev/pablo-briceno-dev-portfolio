@@ -87,7 +87,7 @@ export const projects: Project[] = [
     description:
       "Reproductor de música offline, sin anuncios ni interrupciones.",
     icon: "/apps/noctune.png",
-    // imageQr: "/apps/noctune-qr.png",
+    imageQr: "/apps/noctune-qr.png",
     status: "open-source",
     tags: ["Flutter", "Android"],
     links: [

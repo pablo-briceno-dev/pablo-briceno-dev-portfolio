@@ -8,4 +8,5 @@ export const STATUS_CONFIG: Record<
   "coming-soon": { label: "Próximamente en Google Play", dotColor: "accent2" },
   "in-development": { label: "En desarrollo", dotColor: "muted" },
   archived: { label: "Archivado", dotColor: "muted" },
+  "open-source": { label: "Disponible externamente", dotColor: "accent" },
 };

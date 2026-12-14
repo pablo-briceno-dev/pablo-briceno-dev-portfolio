@@ -1,10 +1,18 @@
 export type ProjectStatus =
   | "available" // Publicado y disponible (Play Store, web, etc)
+  | "open-source" // Código abierto, disponible solo por descarga externa (GitHub Releases, etc.)
   | "coming-soon" // Terminado o casi, pendiente de publicación
   | "in-development" // En construcción activa
   | "archived"; // Descontinuado / ya no se mantiene
 
-export type LinkKind = "play" | "github" | "web" | "external";
+export type LinkKind =
+  | "play"
+  | "github"
+  | "web"
+  | "external"
+  | "apk"
+  | "window"
+  | "linux";
 
 export interface ProjectLink {
   label: string;

@@ -93,7 +93,7 @@ export const projects: Project[] = [
     links: [
       {
         label: "Apk (Android)",
-        href: "https://github.com/pablo-briceno-dev/noctune-app/releases/download/v1.0.8/Noctune.apk",
+        href: "https://github.com/pablo-briceno-dev/noctune-app/releases/latest/download/Noctune.apk",
         kind: "apk",
       },
       {
